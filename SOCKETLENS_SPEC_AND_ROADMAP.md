@@ -312,5 +312,5 @@ socketlens/
 ## 8. Kick-Off Prompt for Subagent
 
 ```markdown
-Please read [SOCKETLENS_SPEC_AND_ROADMAP.md](file:///B:/workgit/socketlens/SOCKETLENS_SPEC_AND_ROADMAP.md) in full and execute Phase 1: scaffold the Go 1.23+ project in `B:\workgit\socketlens`, configure core dependencies (`coder/websocket`, `r3labs/sse/v2`, `spf13/cobra`, `go-chi/chi/v5`), implement the universal WebSocket and Server-Sent Events client engine, build the core frame data models, and write automated tests verifying connection and message receipt against local test endpoints.
+Please read [SOCKETLENS_SPEC_AND_ROADMAP.md](SOCKETLENS_SPEC_AND_ROADMAP.md) in full and execute Phase 1: scaffold the Go 1.23+ project at the repository root, configure core dependencies (`coder/websocket`, `r3labs/sse/v2`, `spf13/cobra`, `go-chi/chi/v5`), implement the universal WebSocket and Server-Sent Events client engine, build the core frame data models, and write automated tests verifying connection and message receipt against local test endpoints.
 ```
